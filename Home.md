@@ -1,4 +1,6 @@
-## Welcome to the wiki homepage of [Interdisciplinary Topics in Biology](http://taoleechem.github.io/biology/) which is instructed by [Prof. Wouter D. Hoff](wouter.hoff@okstate.edu) and [Prof. Junpeng Deng](junpeng.deng@okstate.edu). And the teaching assistant is Prof. Dong Hao in Kuang Yaming Honors School.
+## Welcome 
+
+Welcome to the wiki homepage of [Interdisciplinary Topics in Biology](http://taoleechem.github.io/biology/) which is instructed by [Prof. Wouter D. Hoff](wouter.hoff@okstate.edu) and [Prof. Junpeng Deng](junpeng.deng@okstate.edu). And the teaching assistant is Prof. Dong Hao in Kuang Yaming Honors School.
 
 Here is the general content of this course:
 
