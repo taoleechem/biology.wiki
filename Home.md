@@ -6,10 +6,12 @@ Here is the general content of this course:
 
 - [Course introduction](https://github.com/taoleechem/biology/wiki/1.-Introduction)
 - [How to edit this wiki](https://github.com/taoleechem/biology/wiki/2.-How-To-Edit)
-- [Week one](https://github.com/taoleechem/biology/wiki/3.-Week-One) about introduction & biological diversity
+- [Week one](https://github.com/taoleechem/biology/wiki/3.-Week-One) introduction & biological diversity
 - [Week two](https://github.com/taoleechem/biology/wiki/4.-Week-Two)
 - [Week three](https://github.com/taoleechem/biology/wiki/5.-Week-Three)
 - [Week four](https://github.com/taoleechem/biology/wiki/6.-Week-Four)
 - [Week five](https://github.com/taoleechem/biology/wiki/7.-Week-Five)
+
+Enjoy this wiki page!
 
 
