@@ -12,6 +12,8 @@ Here is the general content of this course:
 - [Week four](https://github.com/taoleechem/biology/wiki/6.-Week-Four)
 - [Week five](https://github.com/taoleechem/biology/wiki/7.-Week-Five)
 
+![split](https://raw.githubusercontent.com/taoleechem/biology/master/Figures-wiki/split.gif)
+
 Enjoy this wiki page!
 
 
