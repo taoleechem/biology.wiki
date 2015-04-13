@@ -4,6 +4,8 @@
 
 此外，我申请了一个域名，同学们可以键入: njubiology.com，会自动跳转到课程主页，此外键入wiki.njubiology.com会自动跳转到wiki页。
 
+week 1的wiki已经上传完毕。
+
 ## Welcome 
 
 Welcome to the wiki homepage of [Interdisciplinary Topics in Biology](http://taoleechem.github.io/biology/) which is instructed by [Prof. Wouter D. Hoff](http://www.researchgate.net/profile/Wouter_Hoff)(email:<wouter.hoff@okstate.edu>) and Prof. Junpeng Deng(email:<junpeng.deng@okstate.edu>). And the teaching assistant is Prof. Dong Hao in Kuang Yaming Honors School.
