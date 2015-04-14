@@ -1,14 +1,14 @@
 ##通知：
 
-![split](https://raw.githubusercontent.com/taoleechem/biology/master/Figures-wiki/class.jpg)
 
 对于新近加入此课程的同学，请注意，我们有一个QQ群：379124589。由于需要维护此wiki，因此我们需要让每一位同学贡献自己的力量。我们现在有五个小组，每组负责一周的工作。具体分组情况请点击[此链接下载](https://github.com/taoleechem/biology/blob/master/Documents/%E5%88%86%E7%BB%84%E5%90%8D%E5%8D%95.xlsx?raw=true)。请加入QQ群后，自行选择加入某一小组，并与该组负责同学联系，组长会分配任务:)
 
 此外，我申请了一个域名，同学们可以键入: njubiology.com，会自动跳转到课程主页，此外键入wiki.njubiology.com会自动跳转到wiki页。
 
-week 1的wiki已经上传完毕。
-
 ## Welcome 
+
+![split](https://raw.githubusercontent.com/taoleechem/biology/master/Figures-wiki/class.jpg)
+
 
 Welcome to the wiki homepage of [Interdisciplinary Topics in Biology](http://taoleechem.github.io/biology/) which is instructed by [Prof. Wouter D. Hoff](http://www.researchgate.net/profile/Wouter_Hoff)(email:<wouter.hoff@okstate.edu>) and Prof. Junpeng Deng(email:<junpeng.deng@okstate.edu>). And the teaching assistant is Prof. Dong Hao in Kuang Yaming Honors School.
 
@@ -22,7 +22,6 @@ Here is the general content of this course:
 - [Week four](https://github.com/taoleechem/biology/wiki/6.-Week-Four)
 - [Week five](https://github.com/taoleechem/biology/wiki/7.-Week-Five)
 
-![split](https://raw.githubusercontent.com/taoleechem/biology/master/Figures-wiki/funny.gif)
 
 
 
@@ -35,5 +34,8 @@ Here is the general content of this course:
 - 如果你比较熟悉GitHub的使用，也可以直接进行修改并commit :)
 
 - 如对wiki的版式或者技术性问题有所看法，也欢迎直接联系我<taoleechem@outlook.com>; 如果对课堂的内容有所疑惑，可以直接发送邮件给授课教授Prof. Wouter D. Hoff <wouter.hoff@okstate.edu>或者本课程的助教老师Prof. Dong Hao, 他是新近加入南大匡院的教授。
+
+![split](https://raw.githubusercontent.com/taoleechem/biology/master/Figures-wiki/funny.gif)
+
 
 Enjoy this wiki page!
