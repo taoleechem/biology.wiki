@@ -2,12 +2,13 @@
 The motor protein(motor motif) acts like a rotary engine and it is powered by proton motive force.
 The detailed structure is shown below.
 
-Steps of the movement
-(1) Metabolism consuming ATP (coorparating with proton pump or sodium pump)
-(2) Proton gradient is generated. 
-(3) The flux of proton go across the bacteria membrane.
-(4) It powers the rotary engine.
-(5) The bacteria can swim.
+> Steps of the movement
+1. Metabolism consuming ATP (coorparating with proton pump or sodium pump)
+2. Proton gradient is generated. 
+3. The flux of proton go across the bacteria membrane.
+4. It powers the rotary engine.
+5. The bacteria can swim.
+
 
 The mechanism of rotary engine is similar with ATP synthase.
 
