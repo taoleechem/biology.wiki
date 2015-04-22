@@ -1,3 +1,3 @@
-**The figures will be upload ASAP.**
+**The figures will be uploaded ASAP.**
 
 Supported by students in DII, Kuang Yaming Honors School, Nanjing University
