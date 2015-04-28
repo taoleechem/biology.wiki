@@ -1,1 +1,2 @@
-<a title="By Yuvalr (Own work) [CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0)], via Wikimedia Commons" href="http://commons.wikimedia.org/wiki/File%3AQuantum_Tunnelling_animation.gif"><img width="512" alt="Quantum Tunnelling animation" src="//upload.wikimedia.org/wikipedia/commons/3/3f/Quantum_Tunnelling_animation.gif"/></a>
+[url=http://commons.wikimedia.org/wiki/File%3AQuantum_Tunnelling_animation.gif][img]//upload.wikimedia.org/wikipedia/commons/3/3f/Quantum_Tunnelling_animation.gif[/img][/url]
+[url=http://commons.wikimedia.org/wiki/File%3AQuantum_Tunnelling_animation.gif]Quantum Tunnelling animation[/url] [CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0)], by Yuvalr (Own work), from Wikimedia Commons
