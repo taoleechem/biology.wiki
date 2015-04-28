@@ -1,4 +1,9 @@
+##Foundations of metabolism
+###Main topics
+- How do cells make a living? How many ways are there to make a living as a cell?
+How do cells “generate” energy needed to live? How can we quantify this?
+	Where did oxygen in in atmosphere and coal in the ground come from?
 
-[Quantum Tunnelling animation]
+###Quantum Tunnelling animation
 
 !http://upload.wikimedia.org/wikipedia/commons/3/3f/Quantum_Tunnelling_animation.gif!
